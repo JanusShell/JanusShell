@@ -53,13 +53,15 @@ Installation instructions will be provided with the official release.
 
 📢 Stay Connected
 
-Follow Janus Team for announcements, updates, and upcoming releases.
+Follow Janus Team to stay updated with the latest news, announcements, and releases.
 
-🐉 Janus Team — Beyond The Limits.
+- 🌐 Official Website: https://JanusShell.github.io
+- 📢 Telegram Channel: https://t.me/JanusShell
+- 📥 Downloads & Releases: Available on our official website.
 
 ---
 
 <p align="center">
-  <strong>JANUS SHELL</strong><br>
+  🐉 <strong>JANUS TEAM</strong><br>
   <i>Beyond The Limits.</i>
 </p>
